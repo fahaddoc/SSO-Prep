@@ -5,6 +5,7 @@ export const {handlers, signIn, signOut, auth} = NextAuth({
     providers: [
         GoogleProvider({clientId: process.env.GOOGLE_CLIENT_ID, clientSecret: process.env.CLIENT_SECRET,}),
     ],
-    secret: process.env.AUTH_SECRET
+    secret: process.env.AUTH_SECRET,
+    debug: true
 });
 export const { GET, POST } = handlers;
